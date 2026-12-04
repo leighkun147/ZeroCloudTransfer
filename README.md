@@ -1,4 +1,4 @@
-# NetDrop
+# ZeroCloudTransfer
 
 A fast, zero-cloud peer-to-peer LAN file and clipboard transfer tool for beaming files between laptops (via CLI) and mobile phones (via a zero-install QR web bridge) over local Wi-Fi.
 
