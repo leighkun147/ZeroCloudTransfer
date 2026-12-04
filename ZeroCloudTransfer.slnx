@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ZeroCloudTransfer.Cli/ZeroCloudTransfer.Cli.csproj" />
+    <Project Path="src/ZeroCloudTransfer.Core/ZeroCloudTransfer.Core.csproj" />
+    <Project Path="src/ZeroCloudTransfer.Infrastructure/ZeroCloudTransfer.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ZeroCloudTransfer.Core.Tests/ZeroCloudTransfer.Core.Tests.csproj" />
+  </Folder>
+</Solution>

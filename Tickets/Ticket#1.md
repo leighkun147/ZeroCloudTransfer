@@ -39,3 +39,8 @@ This solution consists of **1 `.sln` file** split into **4 distinct assemblies (
 ### 4. `ZeroCloudTransfer.Core.Tests` (`xunit`)
 * **Role:** Automated test suite that verifies the state machines and chunk pipeline logic in isolation.
 * **Dependencies:** References `ZeroCloudTransfer.Core`.
+# Ticket #1: Verification command 
+
+`cat src/ZeroCloudTransfer.Infrastructure/ZeroCloudTransfer.Infrastructure.csproj
+cat src/ZeroCloudTransfer.Cli/ZeroCloudTransfer.Cli.csproj
+dotnet build`
