@@ -1,6 +1,11 @@
-component_architecture                        
-Readme.md  
-Transfer_Lifecycle_StateMachine
-Diagram.mmd                    
-SPEC.md               
-Gemini_Generated_Image_nwt9ihnwt9ihnwt9.jpeg  
+# Private local scratchpad & raw diagrams
+_scratch/
+
+# .NET build & IDE artifacts
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.netdrop.state
