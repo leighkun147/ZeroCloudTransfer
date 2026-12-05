@@ -7,6 +7,6 @@ public sealed record TransferManifest(
     //using long will lets us transfer 10GB data clearly 
     int ChunkSizeBytes,
     int TotalChunkCount,
-    string ExpectedFileSha256 //ent during the handshake before a single file chunk moves
+    string ExpectedFileSha256 //sent during the handshake before a single file chunk moves
     //this gives us an immutable source of truth
     );
